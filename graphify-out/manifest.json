@@ -1,0 +1,127 @@
+{
+  "/home/kiment/Projects/GitHub/BoneCollector/.claude/settings.json": {
+    "mtime": 1782059644.5784276,
+    "ast_hash": "e1073342e958ac9f00716938c8f165e3",
+    "semantic_hash": "e1073342e958ac9f00716938c8f165e3"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/eslint.config.js": {
+    "mtime": 1782058428.5092547,
+    "ast_hash": "c237e6f33f697fc8528e5da2326fb68c",
+    "semantic_hash": "c237e6f33f697fc8528e5da2326fb68c"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/package.json": {
+    "mtime": 1782057256.4237304,
+    "ast_hash": "4bfcbd1121cd1412277aee6420e6b33b",
+    "semantic_hash": "4bfcbd1121cd1412277aee6420e6b33b"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/src/audio/audio.ts": {
+    "mtime": 1782058275.4171753,
+    "ast_hash": "d746d08c2542bd031b47f70e761e51dd",
+    "semantic_hash": "d746d08c2542bd031b47f70e761e51dd"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/src/config/gameConfig.ts": {
+    "mtime": 1782057032.6683333,
+    "ast_hash": "54f8288a6a053d85410e3ebf8d82c04a",
+    "semantic_hash": "54f8288a6a053d85410e3ebf8d82c04a"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/src/core/clock.ts": {
+    "mtime": 1782057925.609243,
+    "ast_hash": "07f77c449279fbdedd3524079470246e",
+    "semantic_hash": "07f77c449279fbdedd3524079470246e"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/src/core/rng.ts": {
+    "mtime": 1782057807.3502965,
+    "ast_hash": "9101fad940b2dddce706cd35015d1d7f",
+    "semantic_hash": "9101fad940b2dddce706cd35015d1d7f"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/src/core/save.ts": {
+    "mtime": 1782058393.5842347,
+    "ast_hash": "c4621da6d9e549562d3561dc23f649f4",
+    "semantic_hash": "c4621da6d9e549562d3561dc23f649f4"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/src/core/types.ts": {
+    "mtime": 1782057702.7833447,
+    "ast_hash": "28962b08450ef51cb47fe41a53c980b0",
+    "semantic_hash": "28962b08450ef51cb47fe41a53c980b0"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/src/main.ts": {
+    "mtime": 1782057038.7572918,
+    "ast_hash": "d657f9a55457cb98e72f3aa168f3c9b8",
+    "semantic_hash": "d657f9a55457cb98e72f3aa168f3c9b8"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/src/scenes/BootScene.ts": {
+    "mtime": 1782057029.0863578,
+    "ast_hash": "57c9fba48403f7ea1a5da934d4475c00",
+    "semantic_hash": "57c9fba48403f7ea1a5da934d4475c00"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/tests/audio.test.ts": {
+    "mtime": 1782058280.6331925,
+    "ast_hash": "434d6b4b4d4521aa9cdd59e96c607f54",
+    "semantic_hash": "434d6b4b4d4521aa9cdd59e96c607f54"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/tests/clock.test.ts": {
+    "mtime": 1782057940.9712327,
+    "ast_hash": "536c61e9bc1ea42aecfc74359c2c121f",
+    "semantic_hash": "536c61e9bc1ea42aecfc74359c2c121f"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/tests/rng.test.ts": {
+    "mtime": 1782057820.5512903,
+    "ast_hash": "3a84140f9718e5879864aade230ac9e8",
+    "semantic_hash": "3a84140f9718e5879864aade230ac9e8"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/tests/save.test.ts": {
+    "mtime": 1782058406.266242,
+    "ast_hash": "ada15dc5158edc25c24aa459bb9b232c",
+    "semantic_hash": "ada15dc5158edc25c24aa459bb9b232c"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/tests/smoke.test.ts": {
+    "mtime": 1782057118.0099857,
+    "ast_hash": "a6d5b78d38b5c62b3216ef2fadb0fc0b",
+    "semantic_hash": "a6d5b78d38b5c62b3216ef2fadb0fc0b"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/tests/types.test.ts": {
+    "mtime": 1782057707.3013427,
+    "ast_hash": "74240f3679251ed5ebbbdeaad49e1586",
+    "semantic_hash": "74240f3679251ed5ebbbdeaad49e1586"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/tsconfig.json": {
+    "mtime": 1782057128.8219476,
+    "ast_hash": "f03c7ad97c4cf65766c1db5e06b338d7",
+    "semantic_hash": "f03c7ad97c4cf65766c1db5e06b338d7"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/vitest.config.ts": {
+    "mtime": 1782057117.9819856,
+    "ast_hash": "2ff08c18727b1b13377307aa802e4cfe",
+    "semantic_hash": "2ff08c18727b1b13377307aa802e4cfe"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/CLAUDE.md": {
+    "mtime": 1782059644.5779283,
+    "ast_hash": "3eca91b22d837117f4b9bc0f4e6b8819",
+    "semantic_hash": "3eca91b22d837117f4b9bc0f4e6b8819"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/index.html": {
+    "mtime": 1782052173.1647506,
+    "ast_hash": "a727dc1662b9cd9ce179adb5a0a15607",
+    "semantic_hash": "a727dc1662b9cd9ce179adb5a0a15607"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/docs/GAME_DESIGN.md": {
+    "mtime": 1782055970.332483,
+    "ast_hash": "92b90147d41e6abfacefcfe9fffb56b9",
+    "semantic_hash": "92b90147d41e6abfacefcfe9fffb56b9"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/docs/ROADMAP.md": {
+    "mtime": 1782056003.2981954,
+    "ast_hash": "fea89b4cad92d6048d1381cf210558ff",
+    "semantic_hash": "fea89b4cad92d6048d1381cf210558ff"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/docs/TECH_SPEC.md": {
+    "mtime": 1782055986.843496,
+    "ast_hash": "ae5eefa8ca099235b19fdf9711df6624",
+    "semantic_hash": "ae5eefa8ca099235b19fdf9711df6624"
+  },
+  "/home/kiment/Projects/GitHub/BoneCollector/bone-collector/public/favicon.svg": {
+    "mtime": 1782052173.1662464,
+    "ast_hash": "7e840862161341271697daa99a40d76b",
+    "semantic_hash": "7e840862161341271697daa99a40d76b"
+  }
+}
