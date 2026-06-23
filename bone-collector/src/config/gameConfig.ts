@@ -1,5 +1,6 @@
 import Phaser from 'phaser'
 import { BootScene } from '../scenes/BootScene'
+import { MapScene } from '../scenes/MapScene'
 
 export const gameConfig: Phaser.Types.Core.GameConfig = {
   type: Phaser.AUTO,
@@ -11,5 +12,9 @@ export const gameConfig: Phaser.Types.Core.GameConfig = {
     mode: Phaser.Scale.FIT,
     autoCenter: Phaser.Scale.CENTER_BOTH,
   },
-  scene: [BootScene],
+  physics: {
+    default: 'arcade',
+    arcade: { debug: false },
+  },
+  scene: [BootScene, MapScene],
 }

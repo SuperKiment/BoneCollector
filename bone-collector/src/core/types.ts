@@ -40,6 +40,17 @@ export interface Clock {
   season: Season
 }
 
+export interface Biome {
+  id: string
+  displayName: string
+}
+
+export interface Zone {
+  id: string
+  displayName: string
+  biomeId: string
+}
+
 export interface LootEntry {
   speciesId: string
   biomeId: string
@@ -47,6 +58,15 @@ export interface LootEntry {
   season: Season
   weight: number
   freshChance: number
+  // Distribution de complétude : index 0→complétude 1, …, index 4→complétude 5
+  completenessWeights: readonly [number, number, number, number, number]
+}
+
+// Résultat pur de resolveLoot
+export interface LootDraw {
+  speciesId: string
+  flesh: boolean
+  completeness: 1 | 2 | 3 | 4 | 5
 }
 
 // Minimal pour l'instant — s'enrichira au JALON 3 (étagères/placement).

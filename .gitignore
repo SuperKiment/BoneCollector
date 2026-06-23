@@ -1,1 +1,5 @@
 .agents/
+
+# caveman skills (installed locally, not tracked)
+.claude/skills/caveman*/
+.claude/skills/cavecrew/

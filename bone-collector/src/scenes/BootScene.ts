@@ -15,5 +15,7 @@ export class BootScene extends Phaser.Scene {
         color: '#e8d5b0',
       })
       .setOrigin(0.5)
+
+    this.time.delayedCall(800, () => this.scene.start('MapScene'))
   }
 }
